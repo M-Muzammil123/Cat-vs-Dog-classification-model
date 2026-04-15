@@ -1,0 +1,23 @@
+# Python Virtual Environment
+venv/
+env/
+.env
+
+# MacOS Rules
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model files
+*.h5
+*.keras
+*.model
+
+# Datasets and Image Folders
+dataset/
+random_images/
+predicted_cats/
+predicted_dogs/
